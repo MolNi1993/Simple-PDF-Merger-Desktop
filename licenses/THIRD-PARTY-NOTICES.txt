@@ -1,0 +1,41 @@
+Third-party software in Simple PDF Merger
+=========================================
+
+Apache PDFBox 3.0.8 (pdfbox, pdfbox-io)            https://pdfbox.apache.org/
+  Apache License 2.0; bundled resources under further licences, see PDFBox-LICENSE.txt
+  Copyright 2002-2026 The Apache Software Foundation
+  Based on source code contributed to the original PDFBox project. Copyright (c) 2002-2007, www.pdfbox.org
+  Includes the Adobe Glyph List. Copyright 1997, 1998, 2002, 2007, 2010 Adobe Systems Incorporated.
+  Includes the Zapf Dingbats Glyph List. Copyright 2002, 2010 Adobe Systems Incorporated.
+  Includes the Bidi Mirroring Glyph Property (BidiMirroring-8.0.0.txt). Copyright 1991-2015 Unicode, Inc.
+  Includes parts of TwelveMonkeys ImageIO. Copyright 2008-2016 Harald Kuhr
+  Includes the CMYK ICC profile CGATS001Compat-v2-micro.icc (CC0) by Clinton Ingram, saucecontrol
+
+Apache FontBox 3.0.8                               https://pdfbox.apache.org/
+  Apache License 2.0; bundled resources under further licences, see FontBox-LICENSE.txt
+  Copyright 2008-2026 The Apache Software Foundation
+  Based on source code contributed to the original FontBox project. Copyright (c) 2006-2007, www.fontbox.org
+  Includes the Script Property (Scripts-10.0.0.txt). Copyright 2017 Unicode, Inc.
+
+Apache Commons Logging 1.4.0                       https://commons.apache.org/logging/
+  Apache License 2.0
+  Copyright 2001-2026 The Apache Software Foundation
+
+FlatLaf 3.8                                        https://www.formdev.com/flatlaf/
+  Apache License 2.0
+  Copyright FormDev Software GmbH
+
+The text of the Apache License 2.0 is in the file LICENSE (Windows: LICENSE.txt).
+
+Only in the packages for Windows and Linux
+------------------------------------------
+
+Eclipse Temurin 25.0.5.1+2 (OpenJDK), reduced to the modules the program needs
+  GNU General Public License, version 2, with the Classpath Exception
+  Licence texts and notices: folder "runtime/legal" of the program
+  Source code: https://github.com/adoptium/temurin25-binaries/releases/tag/jdk-25.0.5.1%2B2
+               (file OpenJDK25U-jdk-sources_25.0.5.1_2.tar.gz)
+
+AppImage type 2 runtime (only in the AppImage)     https://github.com/AppImage/type2-runtime
+  MIT License, Copyright (c) 2004-24 Simon Peter and the AppImage contributors; contains squashfuse (BSD 2-Clause),
+  libfuse (LGPL 2.1), zlib and Zstandard (BSD)

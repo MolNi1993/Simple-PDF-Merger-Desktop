@@ -1,0 +1,23 @@
+[Desktop Entry]
+Type=Application
+Name=Simple PDF Merger
+GenericName=PDF Merger
+Comment=Merge PDF files in alphabetical order, with bookmarks from the file names
+Comment[de]=PDF-Dateien alphabetisch zusammenfügen, mit Gliederung aus den Dateinamen
+Comment[fr]=Fusionner des PDF par ordre alphabétique, avec des signets tirés des noms de fichiers
+Comment[es]=Unir archivos PDF por orden alfabético, con marcadores a partir de los nombres
+Comment[pt]=Juntar arquivos PDF em ordem alfabética, com marcadores a partir dos nomes
+Comment[ru]=Объединение PDF в алфавитном порядке, с закладками из имён файлов
+Comment[zh_CN]=按字母顺序合并 PDF，并根据文件名创建书签
+Comment[hi]=PDF फ़ाइलें वर्णानुक्रम में जोड़ें, फ़ाइल नामों से बुकमार्क के साथ
+Comment[ar]=دمج ملفات PDF أبجديًا مع إشارات مرجعية من أسماء الملفات
+Comment[bn]=PDF ফাইল বর্ণানুক্রমে একত্র করুন, ফাইলের নাম থেকে বুকমার্কসহ
+Comment[ur]=PDF فائلیں حروفِ تہجی کی ترتیب سے یکجا کریں، فائل ناموں سے بُک مارکس کے ساتھ
+Exec=simple-pdf-merger %F
+Icon=simple-pdf-merger
+Terminal=false
+Categories=Office;
+Keywords=pdf;merge;join;combine;bookmarks;
+MimeType=application/pdf;
+StartupNotify=true
+StartupWMClass=app-simplepdfmerger-Main

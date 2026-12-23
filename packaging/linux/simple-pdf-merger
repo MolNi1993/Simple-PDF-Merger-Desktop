@@ -1,0 +1,10 @@
+#!/bin/sh
+# Starts Simple PDF Merger with its own Java runtime.
+here=$(dirname "$(readlink -f "$0")")
+# Without a UTF-8 locale Java cannot open files with umlauts or non-Latin letters in their names.
+case "$(locale charmap 2>/dev/null)" in
+  UTF-8) ;;
+  *) export LC_ALL=C.UTF-8 ;;
+esac
+exec "$here/runtime/bin/java" --enable-native-access=ALL-UNNAMED -XX:+UseSerialGC -XX:MaxRAMPercentage=50 \
+  -jar "$here/app/simple-pdf-merger.jar" "$@"
